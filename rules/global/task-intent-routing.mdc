@@ -30,3 +30,7 @@ alwaysApply: true
 ## Фиксация
 
 `Intent` | `Risk` (low/medium/high) | `Activated rules/skills`
+
+## Решения по архитектуре и примитивам
+
+Для спеки, архкомитета и ревью изменений записи, кэша или очереди — `spec-primitives-gate.mdc`, `primitives-catalog-routing.mdc` и skill `spec-primitive-decisions`. До кода требуется утверждение владельца. Для записи, кэша и очереди — обязательный RED.
